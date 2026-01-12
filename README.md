@@ -10,4 +10,4 @@ SoftcoreHideout is a Single Player Tarkov (SPT) mod designed to bring hideout up
 
 1. Download the latest release.
 2. Extract the contents into your SPT installation mod folder ( `SPT/user/mods/`).
-3. Ensure the folder structure is correct (`mods/SoftcoreHideoutServer/`).
+3. Ensure the folder structure is correct (`mods/SoftcoreHideout/Config`).
