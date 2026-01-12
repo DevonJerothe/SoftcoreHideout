@@ -1,0 +1,664 @@
+{
+  "Modules": [
+    {
+      "AreaType": 0,
+      "AreaName": "Vents",
+      "Stages": [
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "5734779624597737e04bf329",
+            "61bf7b6302b3924be92fa8c3"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "5c06779c86f77426e00dd782",
+            "590a3b0486f7743954552bdb"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 1,
+      "AreaName": "Security",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "590c2c9c86f774245b1f03f2"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "60391b0fb847c71012789415",
+            "590c5bbd86f774785762df04"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "5d1b2ffd86f77425243e8d17",
+            "5c06779c86f77426e00dd782"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 2,
+      "AreaName": "WaterCloset",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "62a0a098de7ac8199358053b",
+            "5c13cef886f774072e618e82",
+            "5c13cd2486f774072c757944",
+            "57347c93245977448d35f6e3"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "5e2af29386f7746d4159f077",
+            "59e35ef086f7741777737012",
+            "59e35cbb86f7741778269d83"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "59e35cbb86f7741778269d83",
+            "590c346786f77423e50ed342"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 3,
+      "AreaName": "Stash",
+      "Stages": [
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "59e35ef086f7741777737012",
+            "590c5bbd86f774785762df04"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "59e35ef086f7741777737012"
+          ]
+        },
+        {
+          "Stage": 4,
+          "ItemTpls": [
+            "590c35a486f774273531c822",
+            "57347c77245977448d35f6e2",
+            "57347c5b245977448d35f6e1"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 4,
+      "AreaName": "Generator",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "590a3c0a86f774385a33c450"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "5d1b313086f77425227d1678",
+            "5c06779c86f77426e00dd782"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "61bf7b6302b3924be92fa8c3",
+            "5d1b313086f77425227d1678",
+            "590a3c0a86f774385a33c450"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 5,
+      "AreaName": "Heating",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "57347b8b24597737dd42e192"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "590a373286f774287540368b",
+            "56742c284bdc2d98058b456d"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "5d1c774f86f7746d6620f8db",
+            "5c06779c86f77426e00dd782"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 6,
+      "AreaName": "WaterCollector",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "59e35cbb86f7741778269d83",
+            "57347c77245977448d35f6e2",
+            "57347c5b245977448d35f6e1",
+            "57347c1124597737fb1379e3"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "59e35cbb86f7741778269d83",
+            "5e2af29386f7746d4159f077"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "590c35a486f774273531c822"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 7,
+      "AreaName": "MedStation",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "62a0a043cf4a99369e2624a5",
+            "5d1b3f2d86f774253763b735",
+            "5d1b3a5d86f774252167ba22",
+            "544fb25a4bdc2dfb738b4567"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "5e831507ea0a7c419c2f9bd9",
+            "59e3606886f77417674759a5"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "5c0530ee86f774697952d952",
+            "59e3606886f77417674759a5"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 8,
+      "AreaName": "Kitchen",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "62a09ee4cf4a99369e262453",
+            "5d1b313086f77425227d1678",
+            "59e36c6f86f774176c10a2a7"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "5d1b313086f77425227d1678",
+            "59e35cbb86f7741778269d83",
+            "590c311186f77424d1667482"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "5af0484c86f7740f02001f7f",
+            "59e35abd86f7741778269d82"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 9,
+      "AreaName": "RestSpace",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "57347c1124597737fb1379e3",
+            "57347b8b24597737dd42e192"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "590a3cd386f77436f20848cb"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "5c06782b86f77426df5407d2",
+            "5c06779c86f77426e00dd782",
+            "59e36c6f86f774176c10a2a7"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 10,
+      "AreaName": "Workbench",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "57347c77245977448d35f6e2",
+            "57347c5b245977448d35f6e1",
+            "544fb5454bdc2df8738b456a"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "5d1c819a86f774771b0acd6c",
+            "57347c5b245977448d35f6e1"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "60391a8b3364dc22b04d0ce5"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 11,
+      "AreaName": "IntelligenceCenter",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "62a0a124de7ac81993580542",
+            "5d1b304286f774253763a528",
+            "5c12613b86f7743bbe2c3f76",
+            "59e36c6f86f774176c10a2a7",
+            "574eb85c245977648157eec3"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "59e36c6f86f774176c10a2a7",
+            "590c621186f774138d11ea29",
+            "590a386e86f77429692b27ab"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "6389c7f115805221fb410466",
+            "62a0a16d0b9d3c46de5b6e97",
+            "61bf7c024770ee6f9c6b8b53",
+            "5d0375ff86f774186372f685",
+            "5c05300686f7746dce784e5d"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 12,
+      "AreaName": "ShootingRange",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "57347c77245977448d35f6e2",
+            "61bf7b6302b3924be92fa8c3",
+            "57347c5b245977448d35f6e1"
+            
+          ]
+        },
+        {
+          "Stage": 2, 
+          "ItemTpls": [
+            "61bf7b6302b3924be92fa8c3",
+            "5e2af22086f7746d3f3c33fa",
+            "5c06779c86f77426e00dd782",
+            "5b4391a586f7745321235ab2",
+            "59e35ef086f7741777737012",
+            "590a3cd386f77436f20848cb"
+          ]
+        },
+        {
+          "Stage": 3,
+          "ItemTpls": [
+            "61bf7b6302b3924be92fa8c3",
+            "5c06779c86f77426e00dd782",
+            "5d1b313086f77425227d1678",
+            "5c06782b86f77426df5407d2",
+            "59e36c6f86f774176c10a2a7",
+            "590a3b0486f7743954552bdb",
+            "544fb5454bdc2df8738b456a"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 13,
+      "AreaName": "Library",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "590c651286f7741e566b6461",
+            "590c645c86f77412b01304d9",
+            "590c639286f774151567fa95"
+            
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 14,
+      "AreaName": "ScavCase",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "5b7c710788a4506dec015957"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 15,
+      "AreaName": "Illumination",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "56742c284bdc2d98058b456d"
+          ]
+        },
+        {
+          "Stage": 2,
+          "ItemTpls": [
+            "5d1b392c86f77425243e98fe",
+            "5c06779c86f77426e00dd782"
+          ]
+        },
+        {
+          "Stage": 3, 
+          "ItemTpls": [
+            "5c06779c86f77426e00dd782",
+            "590a3cd386f77436f20848cb"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 16,
+      "AreaName": "PlaceOfFame",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "5e2af47786f7746d404f3aaa",
+            "5d1b392c86f77425243e98fe",
+            "590c31c586f774245e3141b2"
+          ]
+        },
+        {
+          "Stage": 2, 
+          "ItemTpls": [
+            "5e2af22086f7746d3f3c33fa",
+            "590c31c586f774245e3141b2",
+            "590c346786f77423e50ed342",
+            "590a3cd386f77436f20848cb",
+            "57347c1124597737fb1379e3"
+          ]
+        },
+        {
+          "Stage": 3, 
+          "ItemTpls": [
+            "61bf7b6302b3924be92fa8c3",
+            "59e36c6f86f774176c10a2a7",
+            "590a3cd386f77436f20848cb",
+            "57347cd0245977445a2d6ff1"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 17,
+      "AreaName": "AirFilteringUnit",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "619cbf476b8a1b37a54eebf8",
+            "5d0378d486f77420421a5ff4"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 18,
+      "AreaName": "SolarPower",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "6389c85357baa773a825b356",
+            "5d0378d486f77420421a5ff4",
+            "5d03775b86f774203e7e0c4b",
+            "5d0375ff86f774186372f685"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 19,
+      "AreaName": "BoozeGenerator",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "61bf7b6302b3924be92fa8c3",
+            "5d1c774f86f7746d6620f8db",
+            "5d1b39a386f774252339976f",
+            "59e35cbb86f7741778269d83"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 20,
+      "AreaName": "BitcoinFarm",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "5c05300686f7746dce784e5d",
+            "59e36c6f86f774176c10a2a7",
+            "57347cd0245977445a2d6ff1",
+            "5734779624597737e04bf329"
+          ]
+        },
+        {
+          "Stage": 2, 
+          "ItemTpls": [
+            "5d1b313086f77425227d1678",
+            "5d0378d486f77420421a5ff4",
+            "57347c2e24597744902c94a1",
+            "5734779624597737e04bf329"
+          ]
+        },
+        {
+          "Stage": 3, 
+          "ItemTpls": [
+            "5d1b39a386f774252339976f",
+            "5d1b327086f7742525194449",
+            "5d1b2fa286f77425227d1674",
+            "5d03794386f77420415576f5"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 21,
+      "AreaName": "ChristmasIllumination",
+      "Stages": []
+    },
+    {
+      "AreaType": 22,
+      "AreaName": "EmergencyWall",
+      "Stages": [
+        {
+          "Stage": 6,
+          "ItemTpls": [
+            "61bf7b6302b3924be92fa8c3",
+            "5d1b392c86f77425243e98fe",
+            "5c06779c86f77426e00dd782",
+            "59e35cbb86f7741778269d83",
+            "590c346786f77423e50ed342",
+            "57347c1124597737fb1379e3"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 23,
+      "AreaName": "Gym",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "57347c77245977448d35f6e2",
+            "57347c5b245977448d35f6e1",
+            "5734795124597738002c6176",
+            "590c5bbd86f774785762df04"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 24,
+      "AreaName": "WeaponStand",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "590c346786f77423e50ed342",
+            "590c31c586f774245e3141b2",
+            "590a3cd386f77436f20848cb",
+            "57347c5b245977448d35f6e1",
+            "5734795124597738002c6176"
+          ]
+        },
+        {
+          "Stage": 2, 
+          "ItemTpls": [
+            "61bf7b6302b3924be92fa8c3",
+            "5e2af22086f7746d3f3c33fa",
+            "5d1c819a86f774771b0acd6c",
+            "5c06779c86f77426e00dd782",
+            "59e35ef086f7741777737012",
+            "590a3cd386f77436f20848cb",
+            "57347c1124597737fb1379e3"
+          ]
+        },
+        {
+          "Stage": 3, 
+          "ItemTpls": [
+            "61bf7b6302b3924be92fa8c3",
+            "5c06779c86f77426e00dd782",
+            "590c35a486f774273531c822",
+            "590a3cd386f77436f20848cb"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 25,
+      "AreaName": "WeaponStandSecondary",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": []
+        }
+      ]
+    },
+    {
+      "AreaType": 26,
+      "AreaName": "EquipmentPresetsStand",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "5e2af47786f7746d404f3aaa",
+            "590a3cd386f77436f20848cb",
+            "57347c5b245977448d35f6e1",
+            "544fb5454bdc2df8738b456a"
+          ]
+        },
+        {
+          "Stage": 2, 
+          "ItemTpls": [
+            "5e2af4d286f7746d4159f07a",
+            "590c35a486f774273531c822",
+            "590c31c586f774245e3141b2",
+            "590a3cd386f77436f20848cb",
+            "57347c1124597737fb1379e3"
+          ]
+        },
+        {
+          "Stage": 3, 
+          "ItemTpls": [
+            "61bf7b6302b3924be92fa8c3",
+            "5e2af41e86f774755a234b67",
+            "5e2af29386f7746d4159f077",
+            "590a3cd386f77436f20848cb"
+          ]
+        }
+      ]
+    },
+    {
+      "AreaType": 27,
+      "AreaName": "CircleOfCultists",
+      "Stages": [
+        {
+          "Stage": 1,
+          "ItemTpls": [
+            "5b4391a586f7745321235ab2"
+          ]
+        }
+      ]
+    }
+  ]
+}
