@@ -1,9 +1,9 @@
 ﻿using System.Reflection;
+using SPTarkov.Common.Models.Logging;
 using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.DI;
 using SPTarkov.Server.Core.Models.Spt.Mod;
-using SPTarkov.Server.Core.Models.Utils;
-using SPTarkov.Server.Core.Services;
+using SPTarkov.Server.Core.Models.Spt.Tables;
 using Range = SemanticVersioning.Range;
 using Version = SemanticVersioning.Version;
 using SoftcoreHideoutServer;
@@ -12,19 +12,19 @@ using System.Text.Json;
 
 namespace SoftcoreHideoutServer
 {
-    public record ModMetaData : AbstractModMetadata
+    public record ModMetaData : IModMetadata
     {
-        public override string ModGuid { get; init; } = "com.earwaxking.softcorehideout";
-        public override string Name { get; init; } = "SoftcoreHideout";
-        public override string Author { get; init; } = "Earwaxking";
-        public override List<string>? Contributors { get; init; }
-        public override Version Version { get; init; } = new("1.0.0");
-        public override Range SptVersion { get; init; } = new("~4.0");
-        public override List<string>? Incompatibilities { get; init; }
-        public override Dictionary<string, Range>? ModDependencies { get; init; }
-        public override string? Url { get; init; }
-        public override string License { get; init; } = "MIT";
-        public override bool? IsBundleMod { get; init; }
+        public string ModGuid { get; init; } = "com.earwaxking.softcorehideout";
+        public string Name { get; init; } = "SoftcoreHideout";
+        public string Author { get; init; } = "Earwaxking";
+        public List<string>? Contributors { get; init; }
+        public Version Version { get; init; } = new("2.0.0");
+        public Range SptVersion { get; init; } = new("~5.0.0");
+        public bool HasPrepatcher { get; init; } = false;
+        public List<string>? Incompatibilities { get; init; }
+        public Dictionary<string, Range>? ModDependencies { get; init; }
+        public string? Url { get; init; }
+        public string License { get; init; } = "MIT";
     }
     
     public class HideoutConfig
@@ -46,8 +46,8 @@ namespace SoftcoreHideoutServer
     }
 }
 
-[Injectable(typePriority: OnLoadOrder.PostDBModLoader + 1)]
-public class SoftcoreHideout(DatabaseService dbService, ISptLogger<SoftcoreHideout> logger) : IOnLoad
+[Injectable(TypePriority = OnLoadOrder.PostLoad + 1)]
+public class SoftcoreHideout(HideoutTable hideoutTable, ISptLogger<SoftcoreHideout> logger) : IOnLoad
 {
     private readonly Dictionary<(int Area, int Stage), HashSet<string>> _stageLookup = new();
 
@@ -79,8 +79,7 @@ public class SoftcoreHideout(DatabaseService dbService, ISptLogger<SoftcoreHideo
         {
             foreach (var area in hideoutAreas)
             {
-                // skip if type is null, not sure when this could be the case.
-                if (area.Type is null || area.Stages is null) continue;
+                if (area.Stages is null) continue;
                 var areaType = (int)area.Type;
                 foreach (var (level, stage) in area.Stages)
                 {
@@ -107,7 +106,7 @@ public class SoftcoreHideout(DatabaseService dbService, ISptLogger<SoftcoreHideo
         }
     }
     
-    public Task OnLoad()
+    public Task OnLoadAsync(CancellationToken cancellationToken)
     {
         // String configPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "user/mods/SoftcoreHideout/Config", "HideoutStages.json");
         string modPath = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location)!;
@@ -143,7 +142,7 @@ public class SoftcoreHideout(DatabaseService dbService, ISptLogger<SoftcoreHideo
             }
             
             // patch FIR items
-            PatchHideout(dbService.GetHideout().Areas);
+            PatchHideout(hideoutTable.Areas);
         }
         catch(Exception e)
         {
